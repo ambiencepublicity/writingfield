@@ -1,6 +1,6 @@
 ---
 title: "UK to Send More Storm Shadow Missiles to Ukraine as Zelensky Meets PM and Prince William"
-slug: "uk-storm-shadow-missiles-ukraine-zelensky-meets-pm-prince-william"
+slug: "uk-to-send-more-storm-shadow-missiles-to-ukraine"
 description: "The UK has announced a new package of long-range Storm Shadow missiles for Ukraine, set for delivery next month, as President Zelensky held talks with the prime minister and met the Prince of Wales in London."
 date: "2026-12-07"
 category: "World News"
