@@ -7,8 +7,6 @@ category: "Business"
 featuredImage: https://ichef.bbci.co.uk/news/800/cpsprodpb/8123/live/5ebcbde0-efdb-11f1-a14b-41252eb5a417.jpg.webp
 ---
 
-# Wall Street to Launch All-Night Share Trading
-
 Round-the-clock trading will begin this Sunday for five US stock exchanges, including the AI-focused Nasdaq. The change will let investors trade shares in some of the world’s largest companies for 23 hours a day, five days a week.
 
 NYSE president Lynn Martin told the BBC that the longer hours would serve international demand, improve liquidity — the flow of money in and out of the market — and reduce volatility overall. The new schedule starts at 21:00 ET on Sunday (0200 GMT) and runs until 20:00 ET on Friday, with a one-hour maintenance break each evening. The core US session, which opens at 09:30 ET and closes at 16:00 ET, will remain unchanged, as will the opening bell ceremonies.
