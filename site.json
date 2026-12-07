@@ -1,11 +1,11 @@
 {
-  "name": "Global Views",
+  "name": "Writing Field",
   "tagline": "",
-  "description": "Timely Report covers the latest news, viral trends, and diverse topics. We keep you informed on what’s happening right now",
-  "url": "https://globalviews.pages.dev",
+  "description": "",
+  "url": "https://writingfield.pages.dev",
   "analyticsId": "GTM-MB3BW8L2",
   "nav": [
-    { "label": "GitHub", "url": "https://github.com/yourusername" }
+    { "label": "", "url": "" }
   ],
   "footerText": ""
 }
